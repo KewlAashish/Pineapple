@@ -1,0 +1,19 @@
+<!-- public/pineapple.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f7b733"/>
+    </linearGradient>
+  </defs>
+  <!-- crown -->
+  <path d="M64 14c8 8 12 16 12 24-6-4-12-6-12-6s-6 2-12 6c0-8 4-16 12-24z" fill="#2dd4bf"/>
+  <path d="M40 30c8 6 14 12 16 18-8-2-16-2-16-2s-8 0-16 2c2-6 8-12 16-18z" fill="#34d399"/>
+  <path d="M88 30c8 6 14 12 16 18-8-2-16-2-16-2s-8 0-16 2c2-6 8-12 16-18z" fill="#34d399"/>
+  <!-- body -->
+  <ellipse cx="64" cy="82" rx="28" ry="34" fill="url(#g)" stroke="#a16207" stroke-width="2"/>
+  <!-- diamond pattern -->
+  <g stroke="#a16207" stroke-width="1.5" opacity="0.6">
+    <path d="M40 64l48 36M36 74l56 30M36 90l56 14M88 64L40 100M92 74L36 104M92 90L36 108"/>
+  </g>
+</svg>
